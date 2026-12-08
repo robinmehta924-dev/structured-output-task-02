@@ -65,7 +65,7 @@ The exact student values can vary. A successful run looks like:
 ```text
 Valid JSON generated and validated:
 {
-    "name": "Aarav",
+    "name": "Robin",
     "age": 21,
     "course": "Data Science",
     "is_student": true
