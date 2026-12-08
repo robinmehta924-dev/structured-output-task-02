@@ -83,3 +83,15 @@ Python data type: Student
 
 ## GitHub submission
 Create a **public** GitHub repository named `structured-output-task-02`, then upload `main.py`, `requirements.txt`, and `README.md`. Do not upload API keys. Submit the repository URL to UpStartInterns.
+Testing Results
+
+The project was tested using sample JSON responses.
+
+- The first response contained an incorrect data type.
+- The validation system rejected the incorrect response.
+- The retry mechanism tried again.
+- The second response passed JSON Schema validation.
+
+Result: The validation and retry mechanism worked successfully in the test.
+
+Note: Actual AI API integration requires a valid API key and has not yet been tested.
